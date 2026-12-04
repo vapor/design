@@ -66,6 +66,7 @@ Resources:
         PriceClass: PriceClass_All
         ViewerCertificate:
           AcmCertificateArn: !Ref 'AcmCertificateArn'
+          MinimumProtocolVersion: TLSv1.2_2025
           SslSupportMethod: sni-only
   WebsiteCloudFrontPolicies:
     Type: AWS::CloudFront::ResponseHeadersPolicy
